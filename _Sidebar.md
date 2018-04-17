@@ -4,6 +4,13 @@
 
 # Exercises
 
++ [Level 0: Study up](https://github.com/ieeeupsb/workshop-distributed-systems/wiki/Exercises#level-0-study-up-)
++ [Level 1: Let's talk!](https://github.com/ieeeupsb/workshop-distributed-systems/wiki/Exercises#level-1-lets-talk-)
++ [Level 2: Announce yourself](https://github.com/ieeeupsb/workshop-distributed-systems/wiki/Exercises#level-2-announce-yourself-)
++ [Level 3: Let's talk! (privately)](https://github.com/ieeeupsb/workshop-distributed-systems/wiki/Exercises#level-3-lets-talk-privately-)
++ [Level 4: Master Protocoler](https://github.com/ieeeupsb/workshop-distributed-systems/wiki/Exercises#level-4-master-protocoler-)
++ [Level 5: You did it!](https://github.com/ieeeupsb/workshop-distributed-systems/wiki/Exercises#level-5-you-did-it-)
+
 # Brought to you by
 <p align="center">
   <br>
