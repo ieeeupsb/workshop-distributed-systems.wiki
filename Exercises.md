@@ -44,9 +44,9 @@ That means we're going to need to add a bit of extra functionality to the client
 
 #### (Remember in exercise 0 when I said that would be the most verbose exercise? Yeah, I kinda lied about that)
 
-A protocol can be used to distinguish between different types of messages and to attribute different functinality to different incoming messages. Thing is, different clients need to agree on a common protocol in order to be able to properly communicate. So I'm just going to define a rudimentary protocol for you:
+A protocol can be used to distinguish between different types of messages and to attribute different functionality to different incoming messages. Thing is, different clients need to agree on a common protocol in order to be able to properly communicate. So I'm just going to define a rudimentary protocol for you:
 
-Messages will now composed in the following way:
+Messages will now be composed in the following way:
 
 ``` MessageType: *arguments* ```
 
