@@ -90,7 +90,7 @@ So, it's protocol specification time:
 
 ``` Private: <Name> ```
 
-Where <Name> is the name asociated with the client you want to send a PM to.
+Where *Name* is the name associated with the client you want to send a PM to.
 
 ``` PrivatePort: <Port> ``` 
 
@@ -102,7 +102,7 @@ By now your chat is a pretty good software project. You've learned the basic con
 
 + How to distinguish between command and actual messages
 + How to specify a protocol
-+ How prepare private data exchanges
++ How to prepare private data exchanges
 
 But we can still make it better! There are still some tiny things we can add to the protocol that can be really useful in a chat program: 
 
@@ -129,7 +129,7 @@ There's nothing really new here, we're just improving upon your chat, so chop ch
 
 ## Level 5: You did it! 🔥 
 
-If you made it this far than boy howdy, congratulations! You've achieved a pretty complex chat program for a three hour workshop. Right now there's nothing really distributed systems-related that you can do. If you still want to spend some time improving your chat, why not make a bot for your chat or a graphical interface?
+If you made it this far then boy howdy, congratulations! You've achieved a pretty complex chat program for a three hour workshop. Right now there's nothing really distributed systems-related that you can do. If you still want to spend some time improving your chat, why not make a bot for your chat or a graphical interface?
 
 If you do make a bot you can then try to get some cooperation going between those and maybe implement a protocol on top of your other protocol. You can even get a sort of botnet going!
 
