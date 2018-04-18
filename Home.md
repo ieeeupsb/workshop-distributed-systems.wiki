@@ -1,6 +1,6 @@
 # Distributed Systems Workshop wiki
 
-Welcome to this workshop's wiki! This is where you you can see the exercises you're supposed to be doing.
+Welcome to this workshop's wiki! This is where you can see the exercises you're supposed to be doing.
 
 #### Disclaimer: This will be a very technical workshop involving programming concepts that you might not have heard of before. Don't be afraid to call for help if you need it! That's what the instructors are there for 😄
 
